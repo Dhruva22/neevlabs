@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0d17">
 <title>NeevLabs</title>
-<meta name="description" content="NeevLabs designs, builds and integrates practical AI for growing businesses: AI integration, agents, chatbots, websites and ready-made AI skills.">
+<meta name="description" content="NeevLabs designs, builds and integrates practical AI for growing businesses: AI integration, agents, chatbots, websites and ready-made AI skills like Offerbound.">
 <meta property="og:title" content="NeevLabs">
-<meta property="og:description" content="NeevLabs designs, builds and integrates practical AI for growing businesses: AI integration, agents, chatbots, websites and ready-made AI skills.">
+<meta property="og:description" content="NeevLabs designs, builds and integrates practical AI for growing businesses: AI integration, agents, chatbots, websites and ready-made AI skills like Offerbound.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d17'/%3E%3Cg transform='translate%286.4 5%29 scale%280.8%29'%3E%3Cg stroke='%235361c2' stroke-width='3.5'%3E%3Cline x1='14' y1='30' x2='32' y2='14'/%3E%3Cline x1='32' y1='14' x2='50' y2='30'/%3E%3Cline x1='14' y1='30' x2='50' y2='30'/%3E%3Cline x1='14' y1='30' x2='14' y2='52'/%3E%3Cline x1='50' y1='30' x2='50' y2='52'/%3E%3Cline x1='32' y1='14' x2='32' y2='52'/%3E%3C/g%3E%3Crect x='4' y='50' width='56' height='8' fill='%234fe3c1'/%3E%3Ccircle cx='32' cy='14' r='7' fill='%23eef0fa'/%3E%3Ccircle cx='14' cy='30' r='7' fill='%236c5cff'/%3E%3Ccircle cx='50' cy='30' r='7' fill='%236c5cff'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -94,6 +94,34 @@ button:disabled{opacity:.7;cursor:wait}
 .note{font-size:13px;opacity:.8}
 footer{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:14px}
 footer .soft{color:#a2a8c6}
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:clamp(24px,4vw,48px)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--mint);margin-bottom:12px}
+.prod h3{font-size:clamp(30px,3.4vw,40px);font-weight:500}
+.prod .sub{color:var(--soft);font-size:17px;margin:12px 0 18px}
+.feat{margin:0 0 24px;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}
+.feat li{padding-left:22px;position:relative}
+.feat li::before{content:"";position:absolute;left:0;top:.45em;width:10px;height:10px;border-radius:50%;background:var(--mint)}
+.buy{display:flex;flex-wrap:wrap;align-items:center;gap:16px 20px}
+.price{font:500 32px "Space Grotesk",sans-serif;white-space:nowrap}
+.price small{display:block;font:400 13px Inter,sans-serif;color:var(--soft)}
+.fine{font-size:13px;color:var(--soft);margin:18px 0 0}
+.sheet{background:#0b0d17;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.bar{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:13px;color:var(--soft)}
+.bar i{width:10px;height:10px;border-radius:50%;background:#272c4d}
+.bar b{margin-left:6px;color:var(--ink);font-weight:500}
+.sheet table{width:100%;border-collapse:collapse;font-size:14px}
+.sheet th{text-align:left;font-weight:600;color:var(--soft);padding:10px 14px;border-bottom:1px solid var(--line);font-size:13px}
+.sheet td{padding:11px 14px;border-bottom:1px solid #1b1f3d;white-space:nowrap}
+.sheet tr:last-child td{border-bottom:0}
+.chip{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600}
+.c-int{background:#4fe3c1;color:#062a22}.c-fu{background:#6c5cff;color:#fff}.c-ap{background:#1f2449;color:#eef0fa}.c-rj{background:#2a1d2a;color:#e6b3c4}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.stats div{padding:14px;border-right:1px solid var(--line)}.stats div:last-child{border-right:0}
+.stats b{display:block;font:500 24px "Space Grotesk",sans-serif}
+.stats span{font-size:12px;color:var(--soft)}
+.paper .step::before{border-color:var(--paper);box-shadow:0 0 0 4px var(--paper)}
+@media(max-width:900px){.prod{grid-template-columns:minmax(0,1fr);gap:32px}}
+@media(max-width:600px){.sheet td,.sheet th{padding:9px 8px;font-size:13px}.hide-s{display:none}}
 @media(max-width:900px){.top,.head,.why,.cgrid,.case{grid-template-columns:minmax(0,1fr);gap:28px}.facts{grid-template-columns:repeat(3,minmax(0,1fr));border-left:0;padding-left:0;border-top:1.5px solid var(--line);padding-top:18px}.svc{grid-template-columns:2.4em minmax(0,1fr) minmax(0,1.3fr)}.svc ul{grid-column:2/-1}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}}
 @media(max-width:600px){.links{display:none}nav .btn{margin-left:auto}.facts{grid-template-columns:minmax(0,1fr);gap:12px}.facts b{font-size:28px}.svc{grid-template-columns:minmax(0,1fr);gap:10px}.svc ul{grid-column:auto}.steps{grid-template-columns:minmax(0,1fr)}.proof,form{grid-template-columns:minmax(0,1fr)}form{padding:20px}}
 </style>
@@ -103,7 +131,7 @@ footer .soft{color:#a2a8c6}
 
 <nav aria-label="Main">
   <a class="brand" href="#top"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g stroke="#5361c2" stroke-width="4"><line x1="14" y1="30" x2="32" y2="14"/><line x1="32" y1="14" x2="50" y2="30"/><line x1="14" y1="30" x2="50" y2="30"/><line x1="14" y1="30" x2="14" y2="52"/><line x1="50" y1="30" x2="50" y2="52"/><line x1="32" y1="14" x2="32" y2="52"/></g><rect x="4" y="50" width="56" height="9" fill="#4fe3c1"/><circle cx="32" cy="14" r="8" fill="#eef0fa"/><circle cx="14" cy="30" r="8" fill="#6c5cff"/><circle cx="50" cy="30" r="8" fill="#6c5cff"/></svg>NeevLabs</a>
-  <div class="links"><a href="#services">Services</a><a href="#approach">Approach</a><a href="#why">Why NeevLabs</a></div>
+  <div class="links"><a href="#services">Services</a><a href="#products">Products</a><a href="#approach">Approach</a><a href="#why">Why NeevLabs</a></div>
   <a class="btn" href="#contact">Start a project</a>
 </nav>
 
@@ -132,7 +160,47 @@ footer .soft{color:#a2a8c6}
   </div>
 </section>
 
-<section class="band" id="approach">
+<section class="band" id="products">
+  <div class="wrap">
+    <div class="head"><h2>Products</h2><p>Ready-made AI skills you can install in minutes. Built and maintained by NeevLabs.</p></div>
+    <div class="prod">
+      <div>
+        <span class="tag">AI skill for job seekers</span>
+        <h3>Offerbound</h3>
+        <p class="sub">A job application tracker with follow-up reminders. Your AI agent keeps every application, contact and interview in a private Excel workbook on your own computer, and tells you who to chase.</p>
+        <ul class="feat">
+          <li>Builds and maintains your tracker in a local Excel file</li>
+          <li>Finds past applications and interview invites in your email</li>
+          <li>Flags applications with no reply after seven business days</li>
+          <li>Organises recruiters and agencies by firm</li>
+          <li>Dashboards with interview and response rates</li>
+          <li>Reminds you of upcoming interviews and helps you prepare</li>
+        </ul>
+        <div class="buy">
+          <span class="price">$9.99<small>Money-back guarantee</small></span>
+          <a class="btn" href="https://www.agensi.io/skills/offerbound-job-application-tracker-with-follow-up-reminders" target="_blank" rel="noopener">Get Offerbound on Agensi</a>
+        </div>
+        <p class="fine">Works with Claude Code, Cursor, Codex CLI and 30+ other AI agents that can run Python and read local files. Email scanning needs a mail connector.</p>
+      </div>
+      <div class="sheet" role="img" aria-label="Example Offerbound tracker with five applications, two flagged for follow-up">
+        <div class="bar"><i></i><i></i><i></i><b>offerbound.xlsx</b><span style="margin-left:auto">Example data</span></div>
+        <div class="scroll"><table>
+          <thead><tr><th>Company</th><th class="hide-s">Role</th><th>Applied</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Northwind Analytics</td><td class="hide-s">Backend Engineer</td><td>Nov 24</td><td><span class="chip c-int">Interview Dec 17</span></td></tr>
+            <tr><td>Harbour Bank</td><td class="hide-s">Platform Engineer</td><td>Nov 28</td><td><span class="chip c-fu">Follow up</span></td></tr>
+            <tr><td>Lumen Health</td><td class="hide-s">Senior Developer</td><td>Dec 1</td><td><span class="chip c-fu">Follow up</span></td></tr>
+            <tr><td>Cobalt Systems</td><td class="hide-s">Software Engineer</td><td>Dec 9</td><td><span class="chip c-ap">Applied</span></td></tr>
+            <tr><td>Maple Freight</td><td class="hide-s">Data Engineer</td><td>Nov 12</td><td><span class="chip c-rj">Closed</span></td></tr>
+          </tbody>
+        </table></div>
+        <div class="stats"><div><b>5</b><span>Applications</span></div><div><b>40%</b><span>Response rate</span></div><div><b>2</b><span>To follow up</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band paper" id="approach">
   <div class="wrap">
     <div class="head"><h2>How a project runs</h2><p>Short, visible cycles. You see working software early and decide what comes next.</p></div>
     <div class="steps" id="steps"></div>
