@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0d17">
+<title>NeevLabs</title>
+<meta name="description" content="NeevLabs designs, builds and integrates practical AI for growing businesses: AI integration, agents, chatbots, websites and ready-made AI skills.">
+<meta property="og:title" content="NeevLabs">
+<meta property="og:description" content="NeevLabs designs, builds and integrates practical AI for growing businesses: AI integration, agents, chatbots, websites and ready-made AI skills.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d17'/%3E%3Cg transform='translate%286.4 5%29 scale%280.8%29'%3E%3Cg stroke='%235361c2' stroke-width='3.5'%3E%3Cline x1='14' y1='30' x2='32' y2='14'/%3E%3Cline x1='32' y1='14' x2='50' y2='30'/%3E%3Cline x1='14' y1='30' x2='50' y2='30'/%3E%3Cline x1='14' y1='30' x2='14' y2='52'/%3E%3Cline x1='50' y1='30' x2='50' y2='52'/%3E%3Cline x1='32' y1='14' x2='32' y2='52'/%3E%3C/g%3E%3Crect x='4' y='50' width='56' height='8' fill='%234fe3c1'/%3E%3Ccircle cx='32' cy='14' r='7' fill='%23eef0fa'/%3E%3Ccircle cx='14' cy='30' r='7' fill='%236c5cff'/%3E%3Ccircle cx='50' cy='30' r='7' fill='%236c5cff'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, a business website: confident and calm
+   IDEA an architect's section drawing; "Neev" means foundation, every service is a floor built on it
+   PICTURE full-width cross-section: hatched earth, ink foundation, four stepped service floors
+   COLOUR fixed dark: midnight ground, near-white ink, electric indigo leads, mint marks; indigo contact band
+   TYPE Space Grotesk 500/700 + Inter
+   LAYOUT laptop: title across the top with facts at right, drawing full width beneath; phone: title, drawing, facts */
+:root{color-scheme:dark;--bg:#0b0d17;--ink:#eef0fa;--soft:#a2a8c6;--paper:#11142a;--line:#272c4d;--acc:#6c5cff;--mint:#4fe3c1;--l0:#6c5cff;--l1:#1f2449;--l2:#2c3368;--l3:#3c4590;--l4:#5361c2;--earth:#0f1224;--night:#070912}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3,.brand{font-family:"Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;align-items:center;gap:28px;padding-block:18px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:calc(1240px + 10vw);margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:700;text-decoration:none}
+.links{display:flex;gap:24px;margin-left:auto;font-size:15px}
+.links a{text-decoration:none;color:var(--soft)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--acc);color:#fff;font-weight:600;text-decoration:none;border:0;font:600 16px Inter,sans-serif;cursor:pointer}
+.btn:hover{background:#5a49f5}
+.contact .btn:focus-visible,.contact a:focus-visible{outline-color:#fff}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.ghost:hover{background:var(--ink);color:var(--bg)}
+.hero{padding-top:clamp(24px,4vw,48px);padding-bottom:0}
+.top{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px;align-items:end}
+h1{font-size:clamp(38px,5.4vw,64px);font-weight:500;max-width:15ch}
+.lede{font-size:18px;color:var(--soft);max-width:56ch;margin:20px 0 28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;gap:18px;border-left:1.5px solid var(--line);padding-left:24px}
+.facts b{display:block;font:500 34px/1 "Space Grotesk",sans-serif;letter-spacing:-.02em}
+.facts span{color:var(--soft);font-size:15px}
+.fig{position:relative;height:clamp(300px,34vw,420px);margin-top:36px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{paint-order:stroke;stroke-width:0}
+.paper{background:var(--paper)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:40px}
+h2{font-size:clamp(32px,4vw,48px);font-weight:500}
+.head p{color:var(--soft);margin:0;font-size:17px}
+.svc{display:grid;grid-template-columns:3.2em minmax(0,1.1fr) minmax(0,1.5fr) minmax(0,1.2fr);gap:24px;padding-block:28px;border-top:1px solid var(--line);align-items:start}
+.svc:last-child{border-bottom:1px solid var(--line)}
+.svc i{font:normal 700 15px "Space Grotesk",sans-serif;color:var(--mint);padding-top:6px}
+.svc h3{font-size:26px;font-weight:500}
+.svc p{margin:0}
+.svc ul{margin:0;padding:0;list-style:none;font-size:15px;color:var(--soft)}
+.svc li{padding-left:16px;position:relative}
+.svc li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:2px;background:var(--mint)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative}
+.step{padding:34px 24px 0 0;position:relative;border-top:2px solid var(--ink)}
+.step::before{content:"";position:absolute;top:-9px;left:0;width:16px;height:16px;border-radius:50%;background:var(--mint);border:2px solid var(--bg);box-shadow:0 0 0 4px var(--bg)}
+.step h3{font-size:22px;font-weight:500;margin-bottom:8px}
+.step small{display:block;font-weight:600;color:var(--soft);margin-bottom:6px;font-size:14px}
+.step p{margin:0;color:var(--soft);font-size:15px}
+.dark{background:var(--night);color:#eef0fa}
+.dark .soft{color:#a2a8c6}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px}
+.why h2{color:#fff}
+.proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px;margin:0;padding:0;list-style:none}
+.proof li{border-top:1px solid #272c4d;padding-top:14px}
+.proof b{display:block;font:500 19px/1.3 "Space Grotesk",sans-serif;color:#fff;margin-bottom:4px}
+.proof span{color:#a2a8c6;font-size:15px}
+.case{margin-top:40px;background:#141834;border-radius:14px;border:1px solid #272c4d;padding:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-content:start}
+.flow span{background:#1f2449;color:#eef0fa;border-radius:999px;padding:6px 12px;font-size:14px;white-space:nowrap}
+.flow span.k{background:var(--mint);color:#062a22}
+.contact{background:var(--acc);color:#fff}
+.contact h2{color:#fff}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px}
+.cgrid p{font-size:17px}
+form{background:#fff;color:#0b0d17;border-radius:16px;padding:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+.full{grid-column:1/-1}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;border:1.5px solid #c8c3f2;border-radius:10px;background:#fff;color:#0b0d17;width:100%}
+textarea{min-height:110px;resize:vertical}
+.ok.err{background:#ffeef0;color:#7a1024}
+button:disabled{opacity:.7;cursor:wait}
+.ok{grid-column:1/-1;background:#efedff;border-radius:10px;padding:14px 16px;margin:0;font-size:15px}
+.mail{overflow-wrap:anywhere;font:500 24px "Space Grotesk",sans-serif;display:block;margin:6px 0 2px}
+.note{font-size:13px;opacity:.8}
+footer{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:14px}
+footer .soft{color:#a2a8c6}
+@media(max-width:900px){.top,.head,.why,.cgrid,.case{grid-template-columns:minmax(0,1fr);gap:28px}.facts{grid-template-columns:repeat(3,minmax(0,1fr));border-left:0;padding-left:0;border-top:1.5px solid var(--line);padding-top:18px}.svc{grid-template-columns:2.4em minmax(0,1fr) minmax(0,1.3fr)}.svc ul{grid-column:2/-1}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}}
+@media(max-width:600px){.links{display:none}nav .btn{margin-left:auto}.facts{grid-template-columns:minmax(0,1fr);gap:12px}.facts b{font-size:28px}.svc{grid-template-columns:minmax(0,1fr);gap:10px}.svc ul{grid-column:auto}.steps{grid-template-columns:minmax(0,1fr)}.proof,form{grid-template-columns:minmax(0,1fr)}form{padding:20px}}
+</style>
+<style>html{scroll-behavior:smooth}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <a class="brand" href="#top"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g stroke="#5361c2" stroke-width="4"><line x1="14" y1="30" x2="32" y2="14"/><line x1="32" y1="14" x2="50" y2="30"/><line x1="14" y1="30" x2="50" y2="30"/><line x1="14" y1="30" x2="14" y2="52"/><line x1="50" y1="30" x2="50" y2="52"/><line x1="32" y1="14" x2="32" y2="52"/></g><rect x="4" y="50" width="56" height="9" fill="#4fe3c1"/><circle cx="32" cy="14" r="8" fill="#eef0fa"/><circle cx="14" cy="30" r="8" fill="#6c5cff"/><circle cx="50" cy="30" r="8" fill="#6c5cff"/></svg>NeevLabs</a>
+  <div class="links"><a href="#services">Services</a><a href="#approach">Approach</a><a href="#why">Why NeevLabs</a></div>
+  <a class="btn" href="#contact">Start a project</a>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Practical AI, built on a solid foundation.</h1>
+        <p class="lede">NeevLabs designs, builds and integrates AI for growing businesses: chatbots, agents, AI-powered websites and ready-made AI skills. Every build is grounded in years of enterprise backend engineering, so it is secure, reliable and ready to scale.</p>
+        <div class="ctas"><a class="btn" href="#contact">Book a free consultation</a><a class="btn ghost" href="#services">See services</a></div>
+      </div>
+      <div class="facts">
+        <div><b>8+ yrs</b><span>building enterprise backend systems</span></div>
+        <div><b>SOC 2</b><span>SSO and data masking experience</span></div>
+        <div><b>GTA</b><span>based in Ontario, working remotely</span></div>
+      </div>
+    </div>
+    <div class="fig" id="fig" role="img" aria-label="Section drawing: a foundation of secure engineering beneath four floors of services, AI integration, agents and automation, chatbots and websites, and AI skills."></div>
+  </div>
+</header>
+
+<section class="band paper" id="services">
+  <div class="wrap">
+    <div class="head"><h2>What we build</h2><p>Five services, one standard. Each starts with your real workflow and ends with something your team actually uses.</p></div>
+    <div id="svcs"></div>
+  </div>
+</section>
+
+<section class="band" id="approach">
+  <div class="wrap">
+    <div class="head"><h2>How a project runs</h2><p>Short, visible cycles. You see working software early and decide what comes next.</p></div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band dark" id="why">
+  <div class="wrap">
+    <div class="why">
+      <div><h2>Enterprise engineering, applied to AI.</h2><p class="soft" style="font-size:17px;margin-top:18px">Most AI demos break the moment they meet real data, real permissions and real users. NeevLabs is led by a senior backend engineer who has spent years on the parts that make software trustworthy.</p></div>
+      <ul class="proof" id="proof"></ul>
+    </div>
+    <div class="case">
+      <div><h3 style="font-size:24px;font-weight:500;color:#fff">Example build: plain-English data queries</h3><p class="soft" style="margin:10px 0 0;font-size:15px">An AI query tool that lets operations staff ask for data in plain English. It checks the user's role, writes and runs the SQL, validates the result, masks personal information, and explains the answer in plain words.</p></div>
+      <div class="flow" aria-label="Request flow"><span>Question in plain English</span><span>Role-based access check</span><span class="k">AI writes SQL</span><span>Query runs</span><span>Output validated</span><span class="k">PII masked</span><span>Answer with explanation</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap cgrid">
+    <div>
+      <h2>Tell us what you want AI to do.</h2>
+      <p>A free 30-minute call to map your idea, check what is realistic, and outline a fixed-scope first step.</p>
+      <p style="margin-bottom:0">Email us directly<a class="mail" href="mailto:dhruvamehta22@gmail.com">dhruvamehta22@gmail.com</a></p>
+    </div>
+    <form id="form" action="https://formspree.io/f/mjyrrwbz" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="New enquiry from the NeevLabs website">
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+      <label>Name<input id="f-name" name="name" required autocomplete="name"></label>
+      <label>Email<input id="f-email" name="email" type="email" required autocomplete="email"></label>
+      <label class="full">What do you need?<select id="f-type" name="service"><option>AI integration</option><option>Agents and automation</option><option>AI chatbot</option><option>Website</option><option>AI skills</option><option>Not sure yet</option></select></label>
+      <label class="full">A few words about your project<textarea id="f-msg" name="message" placeholder="What is the task, who does it today, and what would better look like?"></textarea></label>
+      <button class="btn full" id="send" type="submit" style="justify-content:center">Send enquiry</button>
+      <p class="ok" id="ok" hidden></p>
+    </form>
+  </div>
+</section>
+
+<footer class="band dark" style="padding-block:28px">
+  <span><b class="brand" style="display:inline;font-size:18px">NeevLabs</b> <span class="soft">AI consulting and development, Greater Toronto Area</span></span>
+  <span class="soft">© 2026 NeevLabs</span>
+</footer>
+
+<script>
+{
+const svcs=[
+ ["AI integration","Connect AI models to the systems you already run: CRMs, databases, internal tools and APIs.",["Secure API and data connections","Role-based access built in","Logging you can audit"]],
+ ["Agents and automation","AI agents that take repetitive, multi-step work off your team, with a person approving what matters.",["Workflow mapping","Human-in-the-loop checkpoints","Monitoring and alerts"]],
+ ["AI chatbots","Support and sales assistants trained on your own documents and policies, on your site or in your tools.",["Answers grounded in your content","Hand-off to a human","Usage and quality reports"]],
+ ["Websites","Fast, modern websites and web apps, with AI features such as smart search and lead capture where they help.",["Design to launch","Mobile-first build","Easy to update"]],
+ ["AI skills","Ready-to-use AI skills, published on marketplaces like agensi.io or built custom for your team.",["Tested, documented skills","Custom skills to order","Updates as models change"]]
+];
+document.getElementById('svcs').innerHTML=svcs.map((s,i)=>`<div class="svc"><i>0${i+1}</i><h3>${s[0]}</h3><p>${s[1]}</p><ul>${s[2].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const steps=[["Week 1","Discover","Map the workflow, the data and the risks. Agree on one measurable outcome."],["Weeks 2 to 4","Build","Ship a working version in short cycles, with your team testing as we go."],["Before launch","Harden","Access control, data masking, error handling and monitoring."],["Ongoing","Hand over","Documentation, training, and optional monthly support."]];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><small>${s[0]}</small><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+const proof=[["Distributed systems","Java, Kotlin, Python and Node.js services with Kafka, Redis, AWS and Oracle Cloud."],["Security by default","SSO, data obfuscation and SOC 2 compliance work in production."],["AI in production","Built an AI query layer with access checks, validation and PII masking."],["Predictable delivery","Three years running sprints, planning and reporting as a Scrum lead."]];
+document.getElementById('proof').innerHTML=proof.map(p=>`<li><b>${p[0]}</b><span>${p[1]}</span></li>`).join('');
+
+const fig=document.getElementById('fig');
+const draw=()=>{
+ const W=fig.clientWidth,H=fig.clientHeight,narrow=W<560;
+ const g=Math.round(H*.66),fx=W*.03,fw=W*.94,fh=Math.min(H-g-14,64);
+ const floors=[["AI integration","AI integration: your systems, APIs, data","var(--l1)","#fff"],["Agents","Agents and automation","var(--l2)","#fff"],["Chatbots + web","Chatbots and websites","var(--l3)","#fff"],["AI skills","AI skills","var(--l4)","#fff"]];
+ const fl=g-10,fh2=Math.min((fl-20)/4,54),fs=narrow?13:15;
+ let s=`<defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="var(--earth)"/><line x1="0" y1="0" x2="0" y2="9" stroke="#1b1f3d" stroke-width="3"/></pattern></defs>`;
+ s+=`<rect x="0" y="${g}" width="${W}" height="${H-g}" fill="url(#hatch)"/><line x1="0" y1="${g}" x2="${W}" y2="${g}" stroke="var(--ink)" stroke-width="2"/>`;
+ s+=`<rect x="${fx}" y="${g-10}" width="${fw}" height="${fh+10}" fill="var(--l0)"/><rect x="${fx}" y="${g-10}" width="${fw}" height="6" fill="var(--mint)"/>`;
+ s+=`<text x="${fx+16}" y="${g+fh/2+6}" fill="#fff" font-size="${fs}" font-family="Space Grotesk,sans-serif" font-weight="500">${narrow?'Foundation: secure engineering':'Neev, the foundation: security, data and systems that scale'}</text>`;
+ floors.forEach((f,i)=>{
+  const w=fw*(.86-i*.15),x=fx+fw*.04,y=fl-(i+1)*fh2;
+  s+=`<rect x="${x}" y="${y}" width="${w}" height="${fh2-4}" fill="${f[2]}" stroke="#0b0d17" stroke-width="1.2"/>`;
+  for(let k=1;k<Math.floor(w/90);k++)s+=`<rect x="${x+k*90-14}" y="${y+8}" width="10" height="${fh2-20}" fill="${f[3]}" opacity=".18"/>`;
+  s+=`<text x="${x+14}" y="${y+fh2/2+3}" fill="${f[3]}" font-size="${fs}" font-family="Inter,sans-serif" font-weight="600">${narrow?f[0]:f[1]}</text>`;
+ });
+ const ax=fx+fw*.93,ty=fl-fh2*3.2;
+ if(W>420){s+=`<line x1="${ax}" y1="${ty+10}" x2="${ax}" y2="${g-14}" stroke="var(--mint)" stroke-width="1.5"/><circle cx="${ax}" cy="${g-14}" r="4" fill="var(--mint)"/><text x="${ax}" y="${ty}" text-anchor="end" fill="var(--ink)" font-size="14" font-family="Inter,sans-serif"><tspan x="${ax}">Neev means</tspan><tspan x="${ax}" dy="18">foundation</tspan></text>`}
+ fig.innerHTML=`<svg width="${W}" height="${H}" aria-hidden="true">${s}</svg>`;
+};
+const ro=new ResizeObserver(draw);ro.observe(fig);
+
+const form=document.getElementById('form'),ok=document.getElementById('ok'),send=document.getElementById('send');
+const say=(t,bad)=>{ok.hidden=false;ok.textContent=t;ok.classList.toggle('err',!!bad)};
+form.addEventListener('submit',async e=>{
+ e.preventDefault();
+ const n=document.getElementById('f-name').value.trim(),m=document.getElementById('f-email').value.trim();
+ if(!n||!/^\S+@\S+\.\S+$/.test(m)){say('Please add your name and a valid email address.',true);return}
+ send.disabled=true;send.textContent='Sending...';ok.hidden=true;
+ try{
+  const res=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+  if(res.ok){form.reset();say('Thanks, '+n+'. Your enquiry has been sent, and we will be in touch soon.')}
+  else{let msg='';try{const d=await res.json();msg=(d.errors||[]).map(x=>x.message).join(' ')}catch(_){}
+   say((msg||'Something went wrong sending your enquiry.')+' You can also email dhruvamehta22@gmail.com.',true)}
+ }catch(_){say('Could not reach the form service. Please check your connection, or email dhruvamehta22@gmail.com.',true)}
+ finally{send.disabled=false;send.textContent='Send enquiry'}
+});
+}
+</script>
+
+</body>
+</html>
